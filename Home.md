@@ -16,6 +16,7 @@ Miku UI 是一个基于 AOSP 的系统，专注于性能优化与和 Miku 有关
 * [构建类型相关](https://github.com/Miku-UI/manifesto/wiki#%E6%9E%84%E5%BB%BA%E7%B1%BB%E5%9E%8B%E7%9B%B8%E5%85%B3)
 * [如何启用 Gapps 构建](https://github.com/Miku-UI/manifesto/wiki#%E5%A6%82%E4%BD%95%E5%90%AF%E7%94%A8-gapps-%E6%9E%84%E5%BB%BA)
 * [如何启用 KernelSU 构建](https://github.com/Miku-UI/manifesto/wiki#%E5%A6%82%E4%BD%95%E5%90%AF%E7%94%A8-kernelsu-%E6%9E%84%E5%BB%BA)
+* [如何为设备启用 Miku UI Boost Framework](https://github.com/Miku-UI/manifesto/wiki#%E5%A6%82%E4%BD%95%E4%B8%BA%E8%AE%BE%E5%A4%87%E5%90%AF%E7%94%A8-miku-ui-boost-framework)
 * [如何添加您的编译者信息](https://github.com/Miku-UI/manifesto/wiki#%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E6%82%A8%E7%9A%84%E7%BC%96%E8%AF%91%E8%80%85%E4%BF%A1%E6%81%AF)
 * [规范提交](https://github.com/Miku-UI/manifesto/wiki#%E8%A7%84%E8%8C%83%E6%8F%90%E4%BA%A4)
 * [如何为 Miku UI 做贡献](https://github.com/Miku-UI/manifesto/wiki#%E5%A6%82%E4%BD%95%E4%B8%BA-miku-ui-%E5%81%9A%E8%B4%A1%E7%8C%AE)
@@ -222,6 +223,22 @@ export TARGET_WITH_KERNEL_SU=true
 ```makefile
 TARGET_WITH_KERNEL_SU := true
 ```
+
+## 如何为设备启用 Miku UI Boost Framework
+
+Miku UI 能够在受支持的高通设备上，启用来自 CAF/CLO ROM 的 Boost Framework 优化，能够大幅提升系统运行速度与响应速度哦！
+您需要改动您的 device 来启用这项特性，如补齐 Perf Blobs 与配置文件、不要使用 Pixel Power HAL、构建对应的 Power 与 Perf packages、开启 Miku UI Boost Framework overlay 等，详情可以参考[以下提交](https://github.com/Diva-Room/Miku_device_xiaomi_mona/commits/a12130334605daef8fc7304f127463e82eb21cfe)
+
+如果您是 LAHAINA 设备（sm8350/sm7325/sm7350）,那么恭喜您，Miku UI 为 LAHAINA 设备提供了一键式的启用方案，您只需要在您的 device.mk 中定义：
+
+```makefile
+TARGET_SUPPORT_MIKU_BOOST_FRAMEWORK := true
+```
+
+即可为您的设备启用 Miku UI Boost Framework ！对于其它平台设备的支持，也欢迎各位提交 PR 哦！
+
+- 注：Miku UI Boost Framework 在 TDA_v0.16.1 以上的系统版本开始支持，且仅支持**高通**设备。
+
 
 ## 如何添加您的编译者信息
 
