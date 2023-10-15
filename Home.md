@@ -173,7 +173,7 @@ OFFICIAL 是官方构建类型，由官方服务器进行编译。
 
 ### 如何申请官方版维护
 
-您必须额外满足以下要求：
+您必须满足以下要求：
 
 * **有长期维护您的设备的意愿**
 * 已向我们申请社区版维护并通过
@@ -238,7 +238,7 @@ TARGET_MIKU_BOOST_FRAMEWORK_PLATFORM := 平台名称
 
 即可为您的设备启用 Miku UI Boost Framework ！对于其它平台设备的支持，也欢迎各位提交 PR 哦！
 
-- 注：Miku UI Boost Framework 在 TDA_v0.16.1 以上的系统版本开始支持，且仅支持**高通**设备。
+- 注：Miku UI Boost Framework 在 TDA_v0.16.1 与 Udon_v0.1.0 以上的系统版本开始支持，且仅支持**高通**设备。
 
 
 ## 如何添加您的编译者信息
