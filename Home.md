@@ -227,7 +227,9 @@ TARGET_WITH_KERNEL_SU := true
 ## 如何为设备启用 Miku UI Boost Framework
 
 Miku UI 能够在受支持的高通设备上，启用来自 CAF/CLO ROM 的 Boost Framework 优化，能够大幅提升系统运行速度与响应速度哦！
-您需要改动您的 device 来启用这项特性，如补齐 Perf Blobs 与配置文件、不要使用 Pixel Power HAL、构建对应的 Power 与 Perf packages、开启 Miku UI Boost Framework overlay 等，详情可以参考[以下提交](https://github.com/Diva-Room/Miku_device_xiaomi_mona/commits/a12130334605daef8fc7304f127463e82eb21cfe)
+~~您需要改动您的 device 来启用这项特性，如补齐 Perf Blobs 与配置文件、不要使用 Pixel Power HAL、构建对应的 Power 与 Perf packages、开启 Miku UI Boost Framework overlay 等，详情可以参考[以下提交](https://github.com/Diva-Room/Miku_device_xiaomi_mona/commits/a12130334605daef8fc7304f127463e82eb21cfe)~~
+
+我们不再支持使用上面的方法来启用 Miku UI Boost Framework，如需在不受支持的设备上启用，请参考[这个提交](https://github.com/Miku-UI/platform_device_qcom_perf/commit/e3a964501f348cc8254240af3d62277c39dbc8aa)在device/qcom/perf内添加支持哦！
 
 如果您是 LAHAINA 设备（sm8350/sm7325/sm7350）、sm6150或sdm660设备，那么恭喜您，Miku UI 为这些设备提供了一键式的启用方案，您只需要在您的 device.mk 中定义：
 
