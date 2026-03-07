@@ -128,7 +128,19 @@ If you want to apply for related maintenance or inquire about related matters, p
 
 **Note: Do not release COMMUNITY and OFFICIAL build variant of ROM without our knowledge. If you want to release them, please apply to us first.**
 
+## About GSI build variant
+
+To date, Miku UI officially supports the following GSI build targets:
+
+* `miku_gsi_phone_arm64` // for arm64 phone
+* `miku_gsi_phone_arm` // for arm phone
+* `miku_gsi_phone_x86` // for x86 phone
+* `miku_gsi_tab_arm64` // for arm64 tablet
+* `miku_gsi_tab_arm` // for arm tablet
+* `miku_gsi_tab_x86` // for x86 tablet
+
 ***
+
 
 ### How to apply for Community Edition maintenance
 
