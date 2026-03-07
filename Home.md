@@ -117,6 +117,16 @@ Miku UI 是一个基于 AOSP 的系统，专注于性能优化与和 Miku 有关
 
 ***
 
+## GSI 构建目标相关
+
+目前为止，Miku UI 支持以下设备的 GSI 构建:
+
+* `miku_gsi_phone_arm64` // for arm64 phone
+* `miku_gsi_phone_arm` // for arm phone
+* `miku_gsi_phone_x86` // for x86 phone
+* `miku_gsi_tab_arm64` // for arm64 tablet
+* `miku_gsi_tab_arm` // for arm tablet
+* `miku_gsi_tab_x86` // for x86 tablet
 
 ## 构建类型相关
 
